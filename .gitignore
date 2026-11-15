@@ -27,3 +27,4 @@ vite.config.ts.timestamp-*
 /resources/.recovery/
 **/.iisacc-temporary.lock
 **/.*.iisacc-preview
+resources/
