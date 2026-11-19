@@ -21,14 +21,14 @@
       "document_id": "urn:iisacc:document:74c085e268097945bbb0aa6f81142cd90af4c31481e11917dfd4554f7e9d4725",
       "source": "NOTICE.md",
       "agent_json": "docs/entrypoints/NOTICE.agent.json",
-      "source_sha256": "19c7e49986711e62bcc659192c7f424355e7ea435c65aa2c538a12f65aa48307",
+      "source_sha256": "2576c3bc5c7b9fba66f70a648cbfd498b37dbcb370ca9c21a26c189e462593fd",
       "role": "guide"
     },
     {
       "document_id": "urn:iisacc:document:3618e00b823739b05ec9d19c5cd86bd7dd9f6c1dbce3f4427ff1674d7edc41dc",
       "source": "README.md",
       "agent_json": "docs/entrypoints/README.agent.json",
-      "source_sha256": "94efeabc96fbafb5c5ef6973714bee4fe6bdc8a16b945e91410fa85d200b1060",
+      "source_sha256": "f154f3d722097db51632445c616e7c83f4fb836e0ed2b1027ad65c89c4527921",
       "role": "overview"
     },
     {

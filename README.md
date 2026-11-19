@@ -75,7 +75,7 @@ component. See [release verification](docs/verification.md) for browser scenario
 
 The package uses Svelte as its only runtime peer and adds no runtime component dependency.
 It uses browser-native input, select, dialog and details behavior, Svelte reactivity/transitions,
-and the official Svelte packaging toolchain. MIT; see LICENSE and NOTICE.md.
+and the official Svelte packaging toolchain. Licensed under Apache 2.0. See LICENSE and NOTICE.md.
 # Windows validation
 
 Shell scripts use LF endings through `.gitattributes`. The installer contract test
@@ -84,10 +84,10 @@ are unavailable; POSIX hosts continue to check the working-file mode.
 
 ## License
 
-SPDX-License-Identifier: MIT
+SPDX-License-Identifier: Apache-2.0
 
 The original code and documentation in this repository are licensed under the
-[MIT License](LICENSE). Third-party code, libraries, fonts, tools, and model
+[Apache License 2.0](LICENSE). Third-party code, libraries, fonts, tools, and model
 weights retain their respective licenses.
 
 <!-- workspace-docs:readme:start -->

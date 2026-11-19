@@ -10,8 +10,8 @@
   },
   "source": {
     "path": "README.md",
-    "sha256": "94efeabc96fbafb5c5ef6973714bee4fe6bdc8a16b945e91410fa85d200b1060",
-    "bytes": 4178,
+    "sha256": "f154f3d722097db51632445c616e7c83f4fb836e0ed2b1027ad65c89c4527921",
+    "bytes": 4214,
     "line_count": 100,
     "encoding": "utf-8",
     "language": "en"
@@ -285,7 +285,7 @@
       "kind": "paragraph",
       "start_line": 76,
       "end_line": 78,
-      "raw": "The package uses Svelte as its only runtime peer and adds no runtime component dependency.\nIt uses browser-native input, select, dialog and details behavior, Svelte reactivity/transitions,\nand the official Svelte packaging toolchain. MIT; see LICENSE and NOTICE.md.\n"
+      "raw": "The package uses Svelte as its only runtime peer and adds no runtime component dependency.\nIt uses browser-native input, select, dialog and details behavior, Svelte reactivity/transitions,\nand the official Svelte packaging toolchain. Licensed under Apache 2.0. See LICENSE and NOTICE.md.\n"
     },
     {
       "id": "b000036",
@@ -338,7 +338,7 @@
       "kind": "paragraph",
       "start_line": 87,
       "end_line": 87,
-      "raw": "SPDX-License-Identifier: MIT\n"
+      "raw": "SPDX-License-Identifier: Apache-2.0\n"
     },
     {
       "id": "b000043",
@@ -352,7 +352,7 @@
       "kind": "paragraph",
       "start_line": 89,
       "end_line": 91,
-      "raw": "The original code and documentation in this repository are licensed under the\n[MIT License](LICENSE). Third-party code, libraries, fonts, tools, and model\nweights retain their respective licenses.\n"
+      "raw": "The original code and documentation in this repository are licensed under the\n[Apache License 2.0](LICENSE). Third-party code, libraries, fonts, tools, and model\nweights retain their respective licenses.\n"
     },
     {
       "id": "b000045",
@@ -517,7 +517,7 @@
       },
       {
         "block_id": "b000044",
-        "label": "MIT License",
+        "label": "Apache License 2.0",
         "target": "LICENSE",
         "kind": "relative",
         "line": 90
