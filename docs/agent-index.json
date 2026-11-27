@@ -13,21 +13,21 @@
     {
       "document_id": "urn:iisacc:document:99ec29a16c41a52c8e65094581c8cd505542d183f6f3ab2cd5f6fcd5ccad8976",
       "source": "AGENT.md",
-      "agent_json": "docs/entrypoints/AGENT.agent.json",
+      "agent_json": "docs/Entrypoints/AGENT.agent.json",
       "source_sha256": "62ee0b2f22a4e5e89228f6a96585fef1667ec3ac9a8e7e4aefa4c640b32260a2",
       "role": "instructions"
     },
     {
       "document_id": "urn:iisacc:document:74c085e268097945bbb0aa6f81142cd90af4c31481e11917dfd4554f7e9d4725",
       "source": "NOTICE.md",
-      "agent_json": "docs/entrypoints/NOTICE.agent.json",
+      "agent_json": "docs/Entrypoints/NOTICE.agent.json",
       "source_sha256": "2576c3bc5c7b9fba66f70a648cbfd498b37dbcb370ca9c21a26c189e462593fd",
       "role": "guide"
     },
     {
       "document_id": "urn:iisacc:document:3618e00b823739b05ec9d19c5cd86bd7dd9f6c1dbce3f4427ff1674d7edc41dc",
       "source": "README.md",
-      "agent_json": "docs/entrypoints/README.agent.json",
+      "agent_json": "docs/Entrypoints/README.agent.json",
       "source_sha256": "f154f3d722097db51632445c616e7c83f4fb836e0ed2b1027ad65c89c4527921",
       "role": "overview"
     },
@@ -35,7 +35,7 @@
       "document_id": "urn:iisacc:document:93d02fe946e79c505947f84bbcd699688e6bce8e4d5ddc0ce0a5c8b31a8bebf8",
       "source": "docs/README.md",
       "agent_json": "docs/README.agent.json",
-      "source_sha256": "1e02c5a8761acde54170ba8886e782fad0134e2ccf0ea32905e2606531246e77",
+      "source_sha256": "3d1ecd2e0c1578f1478c7e462a7bc7ddad07d77c80c880a2af2b6577177f991f",
       "role": "overview"
     },
     {
@@ -49,14 +49,14 @@
       "document_id": "urn:iisacc:document:470c79f2c1ce628afbd8240e3d76c28d8892a0e43290f1b8007649aded79db5d",
       "source": "docs/components.md",
       "agent_json": "docs/components.agent.json",
-      "source_sha256": "9ba5c2ce35eed43a5c6108cc24da60c6fe511e64c78ddac4349b96676173bc0c",
+      "source_sha256": "fe222c8f7ff6320625a27fa922c212c125180e7ac2289a346f02471ae27053f2",
       "role": "guide"
     },
     {
       "document_id": "urn:iisacc:document:ef769cef8bbe32018dd3c1754a4bf68253f218707f1d77039ce418c06f08252d",
       "source": "docs/documentation-structure.md",
       "agent_json": "docs/documentation-structure.agent.json",
-      "source_sha256": "1ac957c4001f1830c971c6d92bf89079e87c09c80c6416a6346b4e9fea25d7a1",
+      "source_sha256": "cfd10119b96ba39947840ad30100807f23d44222496192dd116536b8b1008251",
       "role": "guide"
     },
     {

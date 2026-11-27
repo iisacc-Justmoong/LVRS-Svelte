@@ -14,64 +14,62 @@ ContextMenu는 바인딩:open, x, y, 항목 및 on:itemTriggered를 허용합니
 
 TextEditor 과 CodeEditor 는 일반 텍스트 편집기이며, 네이티브 Qt 리치 텍스트 엔진, 구문 분석 서비스 및 코드 실행은 포함되지 않습니다. CSS 재료는 LVRS 배경 흐림을 근사하며, 네이티브 윈도우 통합은 없습니다. 아이콘은 번들 일반 컨트롤/카드 이름 하위 집합 또는 애플리케이션이 제공하는 SVG 소스를 받습니다.
 
-|컴포넌트|제품군|
-| --- | --- |
-| `AbstractButton` |제어|
-| `AbstractInputBar` |제어|
-| `Alert` |표면|
-| `AlertButton` |표면|
-| `AppCard` |표면|
-| `Card` |표면|
-| `CheckBox` |제어|
-| `CodeEditor` |제어|
-| `ColorPicker` |제어|
-| `ColorPickerButton` |제어|
-| `ComboBox` |제어|
-| `ContextMenu` |내비게이션|
-| `ContextMenuDivider` |내비게이션|
-| `ContextMenuItem` |내비게이션|
-| `DropdownButton` |제어|
-| `HelpButton` |제어|
-| `Hierarchy` |내비게이션|
-| `HierarchyItem` |내비게이션|
-| `HierarchyList` |내비게이션|
-| `HierarchyToolbar` |내비게이션|
-| `Icon` |제어|
-| `IconButton` |제어|
-| `IconMenuButton` |제어|
-| `IconSegmentedControl` |제어|
-| `InputField` |제어|
-| `Label` |제어|
-| `LabelButton` |제어|
-| `LabelMenuButton` |제어|
-| `LabelSegmentedControl` |제어|
-| `Link` |내비게이션|
-| `List` |내비게이션|
-| `ListFooter` |내비게이션|
-| `ListItem` |내비게이션|
-| `ListItemComposite` |내비게이션|
-| `ListItemSelector` |내비게이션|
-| `ListToolbar` |내비게이션|
-| `LvrsThemeProvider` |테마|
-| `MaterialSurface` |표면|
-| `Menu` |내비게이션|
-| `MenuDivider` |내비게이션|
-| `MenuItem` |내비게이션|
-| `Modal` |표면|
-| `PanelMaterial` |표면|
-| `Popover` |표면|
-| `ProgressBar` |제어|
-| `PushButton` |제어|
-| `RadioButton` |제어|
-| `Sheet` |표면|
-| `Slider` |제어|
-| `Stepper` |제어|
-| `Table` |제어|
-| `TableCellItem` |제어|
-| `TableHeader` |제어|
-| `TableRow` |제어|
-| `TextEditor` |제어|
-| `ToggleSwitch` |제어|
-| `ToolbarButton` |내비게이션|
-| `Tooltip` |표면|
-| `WindowMaterial` |표면|
+- 컴포넌트: `AbstractButton`; 제품군: 제어
+- 컴포넌트: `AbstractInputBar`; 제품군: 제어
+- 컴포넌트: `Alert`; 제품군: 표면
+- 컴포넌트: `AlertButton`; 제품군: 표면
+- 컴포넌트: `AppCard`; 제품군: 표면
+- 컴포넌트: `Card`; 제품군: 표면
+- 컴포넌트: `CheckBox`; 제품군: 제어
+- 컴포넌트: `CodeEditor`; 제품군: 제어
+- 컴포넌트: `ColorPicker`; 제품군: 제어
+- 컴포넌트: `ColorPickerButton`; 제품군: 제어
+- 컴포넌트: `ComboBox`; 제품군: 제어
+- 컴포넌트: `ContextMenu`; 제품군: 내비게이션
+- 컴포넌트: `ContextMenuDivider`; 제품군: 내비게이션
+- 컴포넌트: `ContextMenuItem`; 제품군: 내비게이션
+- 컴포넌트: `DropdownButton`; 제품군: 제어
+- 컴포넌트: `HelpButton`; 제품군: 제어
+- 컴포넌트: `Hierarchy`; 제품군: 내비게이션
+- 컴포넌트: `HierarchyItem`; 제품군: 내비게이션
+- 컴포넌트: `HierarchyList`; 제품군: 내비게이션
+- 컴포넌트: `HierarchyToolbar`; 제품군: 내비게이션
+- 컴포넌트: `Icon`; 제품군: 제어
+- 컴포넌트: `IconButton`; 제품군: 제어
+- 컴포넌트: `IconMenuButton`; 제품군: 제어
+- 컴포넌트: `IconSegmentedControl`; 제품군: 제어
+- 컴포넌트: `InputField`; 제품군: 제어
+- 컴포넌트: `Label`; 제품군: 제어
+- 컴포넌트: `LabelButton`; 제품군: 제어
+- 컴포넌트: `LabelMenuButton`; 제품군: 제어
+- 컴포넌트: `LabelSegmentedControl`; 제품군: 제어
+- 컴포넌트: `Link`; 제품군: 내비게이션
+- 컴포넌트: `List`; 제품군: 내비게이션
+- 컴포넌트: `ListFooter`; 제품군: 내비게이션
+- 컴포넌트: `ListItem`; 제품군: 내비게이션
+- 컴포넌트: `ListItemComposite`; 제품군: 내비게이션
+- 컴포넌트: `ListItemSelector`; 제품군: 내비게이션
+- 컴포넌트: `ListToolbar`; 제품군: 내비게이션
+- 컴포넌트: `LvrsThemeProvider`; 제품군: 테마
+- 컴포넌트: `MaterialSurface`; 제품군: 표면
+- 컴포넌트: `Menu`; 제품군: 내비게이션
+- 컴포넌트: `MenuDivider`; 제품군: 내비게이션
+- 컴포넌트: `MenuItem`; 제품군: 내비게이션
+- 컴포넌트: `Modal`; 제품군: 표면
+- 컴포넌트: `PanelMaterial`; 제품군: 표면
+- 컴포넌트: `Popover`; 제품군: 표면
+- 컴포넌트: `ProgressBar`; 제품군: 제어
+- 컴포넌트: `PushButton`; 제품군: 제어
+- 컴포넌트: `RadioButton`; 제품군: 제어
+- 컴포넌트: `Sheet`; 제품군: 표면
+- 컴포넌트: `Slider`; 제품군: 제어
+- 컴포넌트: `Stepper`; 제품군: 제어
+- 컴포넌트: `Table`; 제품군: 제어
+- 컴포넌트: `TableCellItem`; 제품군: 제어
+- 컴포넌트: `TableHeader`; 제품군: 제어
+- 컴포넌트: `TableRow`; 제품군: 제어
+- 컴포넌트: `TextEditor`; 제품군: 제어
+- 컴포넌트: `ToggleSwitch`; 제품군: 제어
+- 컴포넌트: `ToolbarButton`; 제품군: 내비게이션
+- 컴포넌트: `Tooltip`; 제품군: 표면
+- 컴포넌트: `WindowMaterial`; 제품군: 표면

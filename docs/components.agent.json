@@ -10,9 +10,9 @@
   },
   "source": {
     "path": "docs/components.md",
-    "sha256": "9ba5c2ce35eed43a5c6108cc24da60c6fe511e64c78ddac4349b96676173bc0c",
-    "bytes": 4295,
-    "line_count": 77,
+    "sha256": "fe222c8f7ff6320625a27fa922c212c125180e7ac2289a346f02471ae27053f2",
+    "bytes": 5672,
+    "line_count": 75,
     "encoding": "utf-8",
     "language": "ko"
   },
@@ -138,251 +138,306 @@
     },
     {
       "id": "b000017",
-      "kind": "table",
       "start_line": 17,
-      "end_line": 77,
-      "raw": "|컴포넌트|제품군|\n| --- | --- |\n| `AbstractButton` |제어|\n| `AbstractInputBar` |제어|\n| `Alert` |표면|\n| `AlertButton` |표면|\n| `AppCard` |표면|\n| `Card` |표면|\n| `CheckBox` |제어|\n| `CodeEditor` |제어|\n| `ColorPicker` |제어|\n| `ColorPickerButton` |제어|\n| `ComboBox` |제어|\n| `ContextMenu` |내비게이션|\n| `ContextMenuDivider` |내비게이션|\n| `ContextMenuItem` |내비게이션|\n| `DropdownButton` |제어|\n| `HelpButton` |제어|\n| `Hierarchy` |내비게이션|\n| `HierarchyItem` |내비게이션|\n| `HierarchyList` |내비게이션|\n| `HierarchyToolbar` |내비게이션|\n| `Icon` |제어|\n| `IconButton` |제어|\n| `IconMenuButton` |제어|\n| `IconSegmentedControl` |제어|\n| `InputField` |제어|\n| `Label` |제어|\n| `LabelButton` |제어|\n| `LabelMenuButton` |제어|\n| `LabelSegmentedControl` |제어|\n| `Link` |내비게이션|\n| `List` |내비게이션|\n| `ListFooter` |내비게이션|\n| `ListItem` |내비게이션|\n| `ListItemComposite` |내비게이션|\n| `ListItemSelector` |내비게이션|\n| `ListToolbar` |내비게이션|\n| `LvrsThemeProvider` |테마|\n| `MaterialSurface` |표면|\n| `Menu` |내비게이션|\n| `MenuDivider` |내비게이션|\n| `MenuItem` |내비게이션|\n| `Modal` |표면|\n| `PanelMaterial` |표면|\n| `Popover` |표면|\n| `ProgressBar` |제어|\n| `PushButton` |제어|\n| `RadioButton` |제어|\n| `Sheet` |표면|\n| `Slider` |제어|\n| `Stepper` |제어|\n| `Table` |제어|\n| `TableCellItem` |제어|\n| `TableHeader` |제어|\n| `TableRow` |제어|\n| `TextEditor` |제어|\n| `ToggleSwitch` |제어|\n| `ToolbarButton` |내비게이션|\n| `Tooltip` |표면|\n| `WindowMaterial` |표면|\n",
-      "columns": [
-        "컴포넌트",
-        "제품군"
-      ],
-      "rows": [
-        [
-          "`AbstractButton`",
-          "제어"
-        ],
-        [
-          "`AbstractInputBar`",
-          "제어"
-        ],
-        [
-          "`Alert`",
-          "표면"
-        ],
-        [
-          "`AlertButton`",
-          "표면"
-        ],
-        [
-          "`AppCard`",
-          "표면"
-        ],
-        [
-          "`Card`",
-          "표면"
-        ],
-        [
-          "`CheckBox`",
-          "제어"
-        ],
-        [
-          "`CodeEditor`",
-          "제어"
-        ],
-        [
-          "`ColorPicker`",
-          "제어"
-        ],
-        [
-          "`ColorPickerButton`",
-          "제어"
-        ],
-        [
-          "`ComboBox`",
-          "제어"
-        ],
-        [
-          "`ContextMenu`",
-          "내비게이션"
-        ],
-        [
-          "`ContextMenuDivider`",
-          "내비게이션"
-        ],
-        [
-          "`ContextMenuItem`",
-          "내비게이션"
-        ],
-        [
-          "`DropdownButton`",
-          "제어"
-        ],
-        [
-          "`HelpButton`",
-          "제어"
-        ],
-        [
-          "`Hierarchy`",
-          "내비게이션"
-        ],
-        [
-          "`HierarchyItem`",
-          "내비게이션"
-        ],
-        [
-          "`HierarchyList`",
-          "내비게이션"
-        ],
-        [
-          "`HierarchyToolbar`",
-          "내비게이션"
-        ],
-        [
-          "`Icon`",
-          "제어"
-        ],
-        [
-          "`IconButton`",
-          "제어"
-        ],
-        [
-          "`IconMenuButton`",
-          "제어"
-        ],
-        [
-          "`IconSegmentedControl`",
-          "제어"
-        ],
-        [
-          "`InputField`",
-          "제어"
-        ],
-        [
-          "`Label`",
-          "제어"
-        ],
-        [
-          "`LabelButton`",
-          "제어"
-        ],
-        [
-          "`LabelMenuButton`",
-          "제어"
-        ],
-        [
-          "`LabelSegmentedControl`",
-          "제어"
-        ],
-        [
-          "`Link`",
-          "내비게이션"
-        ],
-        [
-          "`List`",
-          "내비게이션"
-        ],
-        [
-          "`ListFooter`",
-          "내비게이션"
-        ],
-        [
-          "`ListItem`",
-          "내비게이션"
-        ],
-        [
-          "`ListItemComposite`",
-          "내비게이션"
-        ],
-        [
-          "`ListItemSelector`",
-          "내비게이션"
-        ],
-        [
-          "`ListToolbar`",
-          "내비게이션"
-        ],
-        [
-          "`LvrsThemeProvider`",
-          "테마"
-        ],
-        [
-          "`MaterialSurface`",
-          "표면"
-        ],
-        [
-          "`Menu`",
-          "내비게이션"
-        ],
-        [
-          "`MenuDivider`",
-          "내비게이션"
-        ],
-        [
-          "`MenuItem`",
-          "내비게이션"
-        ],
-        [
-          "`Modal`",
-          "표면"
-        ],
-        [
-          "`PanelMaterial`",
-          "표면"
-        ],
-        [
-          "`Popover`",
-          "표면"
-        ],
-        [
-          "`ProgressBar`",
-          "제어"
-        ],
-        [
-          "`PushButton`",
-          "제어"
-        ],
-        [
-          "`RadioButton`",
-          "제어"
-        ],
-        [
-          "`Sheet`",
-          "표면"
-        ],
-        [
-          "`Slider`",
-          "제어"
-        ],
-        [
-          "`Stepper`",
-          "제어"
-        ],
-        [
-          "`Table`",
-          "제어"
-        ],
-        [
-          "`TableCellItem`",
-          "제어"
-        ],
-        [
-          "`TableHeader`",
-          "제어"
-        ],
-        [
-          "`TableRow`",
-          "제어"
-        ],
-        [
-          "`TextEditor`",
-          "제어"
-        ],
-        [
-          "`ToggleSwitch`",
-          "제어"
-        ],
-        [
-          "`ToolbarButton`",
-          "내비게이션"
-        ],
-        [
-          "`Tooltip`",
-          "표면"
-        ],
-        [
-          "`WindowMaterial`",
-          "표면"
-        ]
+      "end_line": 75,
+      "raw": "- 컴포넌트: `AbstractButton`; 제품군: 제어\n- 컴포넌트: `AbstractInputBar`; 제품군: 제어\n- 컴포넌트: `Alert`; 제품군: 표면\n- 컴포넌트: `AlertButton`; 제품군: 표면\n- 컴포넌트: `AppCard`; 제품군: 표면\n- 컴포넌트: `Card`; 제품군: 표면\n- 컴포넌트: `CheckBox`; 제품군: 제어\n- 컴포넌트: `CodeEditor`; 제품군: 제어\n- 컴포넌트: `ColorPicker`; 제품군: 제어\n- 컴포넌트: `ColorPickerButton`; 제품군: 제어\n- 컴포넌트: `ComboBox`; 제품군: 제어\n- 컴포넌트: `ContextMenu`; 제품군: 내비게이션\n- 컴포넌트: `ContextMenuDivider`; 제품군: 내비게이션\n- 컴포넌트: `ContextMenuItem`; 제품군: 내비게이션\n- 컴포넌트: `DropdownButton`; 제품군: 제어\n- 컴포넌트: `HelpButton`; 제품군: 제어\n- 컴포넌트: `Hierarchy`; 제품군: 내비게이션\n- 컴포넌트: `HierarchyItem`; 제품군: 내비게이션\n- 컴포넌트: `HierarchyList`; 제품군: 내비게이션\n- 컴포넌트: `HierarchyToolbar`; 제품군: 내비게이션\n- 컴포넌트: `Icon`; 제품군: 제어\n- 컴포넌트: `IconButton`; 제품군: 제어\n- 컴포넌트: `IconMenuButton`; 제품군: 제어\n- 컴포넌트: `IconSegmentedControl`; 제품군: 제어\n- 컴포넌트: `InputField`; 제품군: 제어\n- 컴포넌트: `Label`; 제품군: 제어\n- 컴포넌트: `LabelButton`; 제품군: 제어\n- 컴포넌트: `LabelMenuButton`; 제품군: 제어\n- 컴포넌트: `LabelSegmentedControl`; 제품군: 제어\n- 컴포넌트: `Link`; 제품군: 내비게이션\n- 컴포넌트: `List`; 제품군: 내비게이션\n- 컴포넌트: `ListFooter`; 제품군: 내비게이션\n- 컴포넌트: `ListItem`; 제품군: 내비게이션\n- 컴포넌트: `ListItemComposite`; 제품군: 내비게이션\n- 컴포넌트: `ListItemSelector`; 제품군: 내비게이션\n- 컴포넌트: `ListToolbar`; 제품군: 내비게이션\n- 컴포넌트: `LvrsThemeProvider`; 제품군: 테마\n- 컴포넌트: `MaterialSurface`; 제품군: 표면\n- 컴포넌트: `Menu`; 제품군: 내비게이션\n- 컴포넌트: `MenuDivider`; 제품군: 내비게이션\n- 컴포넌트: `MenuItem`; 제품군: 내비게이션\n- 컴포넌트: `Modal`; 제품군: 표면\n- 컴포넌트: `PanelMaterial`; 제품군: 표면\n- 컴포넌트: `Popover`; 제품군: 표면\n- 컴포넌트: `ProgressBar`; 제품군: 제어\n- 컴포넌트: `PushButton`; 제품군: 제어\n- 컴포넌트: `RadioButton`; 제품군: 제어\n- 컴포넌트: `Sheet`; 제품군: 표면\n- 컴포넌트: `Slider`; 제품군: 제어\n- 컴포넌트: `Stepper`; 제품군: 제어\n- 컴포넌트: `Table`; 제품군: 제어\n- 컴포넌트: `TableCellItem`; 제품군: 제어\n- 컴포넌트: `TableHeader`; 제품군: 제어\n- 컴포넌트: `TableRow`; 제품군: 제어\n- 컴포넌트: `TextEditor`; 제품군: 제어\n- 컴포넌트: `ToggleSwitch`; 제품군: 제어\n- 컴포넌트: `ToolbarButton`; 제품군: 내비게이션\n- 컴포넌트: `Tooltip`; 제품군: 표면\n- 컴포넌트: `WindowMaterial`; 제품군: 표면\n",
+      "kind": "list",
+      "items": [
+        {
+          "marker": "-",
+          "text": "컴포넌트: `AbstractButton`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `AbstractInputBar`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `Alert`; 제품군: 표면",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `AlertButton`; 제품군: 표면",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `AppCard`; 제품군: 표면",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `Card`; 제품군: 표면",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `CheckBox`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `CodeEditor`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `ColorPicker`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `ColorPickerButton`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `ComboBox`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `ContextMenu`; 제품군: 내비게이션",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `ContextMenuDivider`; 제품군: 내비게이션",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `ContextMenuItem`; 제품군: 내비게이션",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `DropdownButton`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `HelpButton`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `Hierarchy`; 제품군: 내비게이션",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `HierarchyItem`; 제품군: 내비게이션",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `HierarchyList`; 제품군: 내비게이션",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `HierarchyToolbar`; 제품군: 내비게이션",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `Icon`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `IconButton`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `IconMenuButton`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `IconSegmentedControl`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `InputField`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `Label`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `LabelButton`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `LabelMenuButton`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `LabelSegmentedControl`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `Link`; 제품군: 내비게이션",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `List`; 제품군: 내비게이션",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `ListFooter`; 제품군: 내비게이션",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `ListItem`; 제품군: 내비게이션",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `ListItemComposite`; 제품군: 내비게이션",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `ListItemSelector`; 제품군: 내비게이션",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `ListToolbar`; 제품군: 내비게이션",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `LvrsThemeProvider`; 제품군: 테마",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `MaterialSurface`; 제품군: 표면",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `Menu`; 제품군: 내비게이션",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `MenuDivider`; 제품군: 내비게이션",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `MenuItem`; 제품군: 내비게이션",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `Modal`; 제품군: 표면",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `PanelMaterial`; 제품군: 표면",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `Popover`; 제품군: 표면",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `ProgressBar`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `PushButton`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `RadioButton`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `Sheet`; 제품군: 표면",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `Slider`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `Stepper`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `Table`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `TableCellItem`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `TableHeader`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `TableRow`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `TextEditor`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `ToggleSwitch`; 제품군: 제어",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `ToolbarButton`; 제품군: 내비게이션",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `Tooltip`; 제품군: 표면",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "컴포넌트: `WindowMaterial`; 제품군: 표면",
+          "checked": null
+        }
       ]
     }
   ],
@@ -408,253 +463,7 @@
     ],
     "commands": [],
     "links": [],
-    "tables": [
-      {
-        "block_id": "b000017",
-        "columns": [
-          "컴포넌트",
-          "제품군"
-        ],
-        "rows": [
-          [
-            "`AbstractButton`",
-            "제어"
-          ],
-          [
-            "`AbstractInputBar`",
-            "제어"
-          ],
-          [
-            "`Alert`",
-            "표면"
-          ],
-          [
-            "`AlertButton`",
-            "표면"
-          ],
-          [
-            "`AppCard`",
-            "표면"
-          ],
-          [
-            "`Card`",
-            "표면"
-          ],
-          [
-            "`CheckBox`",
-            "제어"
-          ],
-          [
-            "`CodeEditor`",
-            "제어"
-          ],
-          [
-            "`ColorPicker`",
-            "제어"
-          ],
-          [
-            "`ColorPickerButton`",
-            "제어"
-          ],
-          [
-            "`ComboBox`",
-            "제어"
-          ],
-          [
-            "`ContextMenu`",
-            "내비게이션"
-          ],
-          [
-            "`ContextMenuDivider`",
-            "내비게이션"
-          ],
-          [
-            "`ContextMenuItem`",
-            "내비게이션"
-          ],
-          [
-            "`DropdownButton`",
-            "제어"
-          ],
-          [
-            "`HelpButton`",
-            "제어"
-          ],
-          [
-            "`Hierarchy`",
-            "내비게이션"
-          ],
-          [
-            "`HierarchyItem`",
-            "내비게이션"
-          ],
-          [
-            "`HierarchyList`",
-            "내비게이션"
-          ],
-          [
-            "`HierarchyToolbar`",
-            "내비게이션"
-          ],
-          [
-            "`Icon`",
-            "제어"
-          ],
-          [
-            "`IconButton`",
-            "제어"
-          ],
-          [
-            "`IconMenuButton`",
-            "제어"
-          ],
-          [
-            "`IconSegmentedControl`",
-            "제어"
-          ],
-          [
-            "`InputField`",
-            "제어"
-          ],
-          [
-            "`Label`",
-            "제어"
-          ],
-          [
-            "`LabelButton`",
-            "제어"
-          ],
-          [
-            "`LabelMenuButton`",
-            "제어"
-          ],
-          [
-            "`LabelSegmentedControl`",
-            "제어"
-          ],
-          [
-            "`Link`",
-            "내비게이션"
-          ],
-          [
-            "`List`",
-            "내비게이션"
-          ],
-          [
-            "`ListFooter`",
-            "내비게이션"
-          ],
-          [
-            "`ListItem`",
-            "내비게이션"
-          ],
-          [
-            "`ListItemComposite`",
-            "내비게이션"
-          ],
-          [
-            "`ListItemSelector`",
-            "내비게이션"
-          ],
-          [
-            "`ListToolbar`",
-            "내비게이션"
-          ],
-          [
-            "`LvrsThemeProvider`",
-            "테마"
-          ],
-          [
-            "`MaterialSurface`",
-            "표면"
-          ],
-          [
-            "`Menu`",
-            "내비게이션"
-          ],
-          [
-            "`MenuDivider`",
-            "내비게이션"
-          ],
-          [
-            "`MenuItem`",
-            "내비게이션"
-          ],
-          [
-            "`Modal`",
-            "표면"
-          ],
-          [
-            "`PanelMaterial`",
-            "표면"
-          ],
-          [
-            "`Popover`",
-            "표면"
-          ],
-          [
-            "`ProgressBar`",
-            "제어"
-          ],
-          [
-            "`PushButton`",
-            "제어"
-          ],
-          [
-            "`RadioButton`",
-            "제어"
-          ],
-          [
-            "`Sheet`",
-            "표면"
-          ],
-          [
-            "`Slider`",
-            "제어"
-          ],
-          [
-            "`Stepper`",
-            "제어"
-          ],
-          [
-            "`Table`",
-            "제어"
-          ],
-          [
-            "`TableCellItem`",
-            "제어"
-          ],
-          [
-            "`TableHeader`",
-            "제어"
-          ],
-          [
-            "`TableRow`",
-            "제어"
-          ],
-          [
-            "`TextEditor`",
-            "제어"
-          ],
-          [
-            "`ToggleSwitch`",
-            "제어"
-          ],
-          [
-            "`ToolbarButton`",
-            "내비게이션"
-          ],
-          [
-            "`Tooltip`",
-            "표면"
-          ],
-          [
-            "`WindowMaterial`",
-            "표면"
-          ]
-        ]
-      }
-    ]
+    "tables": []
   },
   "provenance": {
     "generator": "workspace-docs",
